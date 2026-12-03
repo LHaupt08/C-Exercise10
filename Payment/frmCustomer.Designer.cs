@@ -1,6 +1,6 @@
 ﻿namespace Payment;
 
-partial class Form1
+partial class frmCustomer
 {
     /// <summary>
     ///  Required designer variable.
@@ -28,104 +28,111 @@ partial class Form1
     /// </summary>
     private void InitializeComponent()
     {
-            this.label1 = new System.Windows.Forms.Label();
-            this.cboNames = new System.Windows.Forms.ComboBox();
-            this.label2 = new System.Windows.Forms.Label();
-            this.btnSelectPayment = new System.Windows.Forms.Button();
-            this.btnSave = new System.Windows.Forms.Button();
-            this.btnExit = new System.Windows.Forms.Button();
-            this.lblPayment = new System.Windows.Forms.Label();
-            this.SuspendLayout();
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(19, 16);
-            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(95, 15);
-            this.label1.TabIndex = 5;
-            this.label1.Text = "Customer name:";
-            // 
-            // cboNames
-            // 
-            this.cboNames.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cboNames.FormattingEnabled = true;
-            this.cboNames.Location = new System.Drawing.Point(132, 14);
-            this.cboNames.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
-            this.cboNames.Name = "cboNames";
-            this.cboNames.Size = new System.Drawing.Size(264, 23);
-            this.cboNames.TabIndex = 0;
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(19, 62);
-            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(102, 15);
-            this.label2.TabIndex = 6;
-            this.label2.Text = "Payment method:";
-            // 
-            // btnSelectPayment
-            // 
-            this.btnSelectPayment.Location = new System.Drawing.Point(272, 82);
-            this.btnSelectPayment.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
-            this.btnSelectPayment.Name = "btnSelectPayment";
-            this.btnSelectPayment.Size = new System.Drawing.Size(124, 23);
-            this.btnSelectPayment.TabIndex = 1;
-            this.btnSelectPayment.Text = "Select Payment";
-            this.btnSelectPayment.UseVisualStyleBackColor = true;
-            // 
-            // btnSave
-            // 
-            this.btnSave.Location = new System.Drawing.Point(230, 204);
-            this.btnSave.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
-            this.btnSave.Name = "btnSave";
-            this.btnSave.Size = new System.Drawing.Size(75, 23);
-            this.btnSave.TabIndex = 2;
-            this.btnSave.Text = "&Save";
-            this.btnSave.UseVisualStyleBackColor = true;
-            // 
-            // btnExit
-            // 
-            this.btnExit.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.btnExit.Location = new System.Drawing.Point(321, 204);
-            this.btnExit.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
-            this.btnExit.Name = "btnExit";
-            this.btnExit.Size = new System.Drawing.Size(75, 23);
-            this.btnExit.TabIndex = 3;
-            this.btnExit.Text = "E&xit";
-            this.btnExit.UseVisualStyleBackColor = true;
-            // 
-            // lblPayment
-            // 
-            this.lblPayment.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.lblPayment.Location = new System.Drawing.Point(19, 82);
-            this.lblPayment.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.lblPayment.Name = "lblPayment";
-            this.lblPayment.Size = new System.Drawing.Size(230, 103);
-            this.lblPayment.TabIndex = 4;
-            // 
-            // Form1
-            // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.CancelButton = this.btnExit;
-            this.ClientSize = new System.Drawing.Size(416, 238);
-            this.Controls.Add(this.lblPayment);
-            this.Controls.Add(this.btnExit);
-            this.Controls.Add(this.btnSave);
-            this.Controls.Add(this.btnSelectPayment);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.cboNames);
-            this.Controls.Add(this.label1);
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
-            this.Name = "Form1";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Customer";
-            this.ResumeLayout(false);
-            this.PerformLayout();
+        label1 = new Label();
+        cboNames = new ComboBox();
+        label2 = new Label();
+        btnSelectPayment = new Button();
+        btnSave = new Button();
+        btnExit = new Button();
+        lblPayment = new Label();
+        SuspendLayout();
+        // 
+        // label1
+        // 
+        label1.AutoSize = true;
+        label1.Location = new Point(19, 16);
+        label1.Margin = new Padding(2, 0, 2, 0);
+        label1.Name = "label1";
+        label1.Size = new Size(95, 15);
+        label1.TabIndex = 5;
+        label1.Text = "Customer name:";
+        // 
+        // cboNames
+        // 
+        cboNames.DropDownStyle = ComboBoxStyle.DropDownList;
+        cboNames.FormattingEnabled = true;
+        cboNames.Location = new Point(132, 14);
+        cboNames.Margin = new Padding(2);
+        cboNames.Name = "cboNames";
+        cboNames.Size = new Size(264, 23);
+        cboNames.TabIndex = 0;
+        cboNames.SelectedIndexChanged += cboNames_SelectedIndexChanged;
+        // 
+        // label2
+        // 
+        label2.AutoSize = true;
+        label2.Location = new Point(19, 62);
+        label2.Margin = new Padding(2, 0, 2, 0);
+        label2.Name = "label2";
+        label2.Size = new Size(102, 15);
+        label2.TabIndex = 6;
+        label2.Text = "Payment method:";
+        // 
+        // btnSelectPayment
+        // 
+        btnSelectPayment.Location = new Point(272, 82);
+        btnSelectPayment.Margin = new Padding(2);
+        btnSelectPayment.Name = "btnSelectPayment";
+        btnSelectPayment.Size = new Size(124, 23);
+        btnSelectPayment.TabIndex = 1;
+        btnSelectPayment.Text = "Select Payment";
+        btnSelectPayment.UseVisualStyleBackColor = true;
+        btnSelectPayment.Click += btnSelectPayment_Click;
+        // 
+        // btnSave
+        // 
+        btnSave.Location = new Point(230, 204);
+        btnSave.Margin = new Padding(2);
+        btnSave.Name = "btnSave";
+        btnSave.Size = new Size(75, 23);
+        btnSave.TabIndex = 2;
+        btnSave.Text = "&Save";
+        btnSave.UseVisualStyleBackColor = true;
+        btnSave.Click += btnSave_Click;
+        // 
+        // btnExit
+        // 
+        btnExit.DialogResult = DialogResult.Cancel;
+        btnExit.Location = new Point(321, 204);
+        btnExit.Margin = new Padding(2);
+        btnExit.Name = "btnExit";
+        btnExit.Size = new Size(75, 23);
+        btnExit.TabIndex = 3;
+        btnExit.Text = "E&xit";
+        btnExit.UseVisualStyleBackColor = true;
+        btnExit.Click += btnExit_Click;
+        // 
+        // lblPayment
+        // 
+        lblPayment.BorderStyle = BorderStyle.Fixed3D;
+        lblPayment.Location = new Point(19, 82);
+        lblPayment.Margin = new Padding(2, 0, 2, 0);
+        lblPayment.Name = "lblPayment";
+        lblPayment.Size = new Size(230, 103);
+        lblPayment.TabIndex = 4;
+        lblPayment.TextChanged += lblPayment_TextChanged;
+        // 
+        // frmCustomer
+        // 
+        AutoScaleDimensions = new SizeF(7F, 15F);
+        AutoScaleMode = AutoScaleMode.Font;
+        CancelButton = btnExit;
+        ClientSize = new Size(416, 238);
+        Controls.Add(lblPayment);
+        Controls.Add(btnExit);
+        Controls.Add(btnSave);
+        Controls.Add(btnSelectPayment);
+        Controls.Add(label2);
+        Controls.Add(cboNames);
+        Controls.Add(label1);
+        Margin = new Padding(2);
+        Name = "frmCustomer";
+        StartPosition = FormStartPosition.CenterScreen;
+        Text = "Customer";
+        FormClosing += frmCustomer_FormClosing;
+        Load += frmCustomer_Load;
+        ResumeLayout(false);
+        PerformLayout();
 
     }
 
