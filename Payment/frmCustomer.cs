@@ -114,6 +114,20 @@ public partial class frmCustomer : Form
 
             DialogResult button = MessageBox.Show(message, "Customer", MessageBoxButtons.YesNoCancel, MessageBoxIcon.Warning);
 
+            if (button == DialogResult.Yes)
+            {
+                if (IsValidData())
+                    SaveData();
+                else
+                    e.Cancel = true;
+           
+            }  
+
+            if (button == DialogResult.Cancel)
+            {
+                e.Cancel = true;
+            }
+
         }
 
     }
